@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+2df2dfd5b9e846e23649949a0cd9c8da86021d11f0521c096815a4c892cad88e  sc_rpg_recommended_win_lin_v1.0.0.zip
+cc37d010c43f25a0b3b8571346c681065d7f12780faa83be4e69ce56b044e96a  install_rpg_recommended.ps1
